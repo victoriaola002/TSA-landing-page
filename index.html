@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <!-- Navbar -->
+     <header class="bg-indigo-900 text-white">
+        <nav class="w-11/12 container mx-auto py-4 flex justify-between items-center">
+            <!-- logo -->
+            <div>
+                <img src="https://techstudioacademy.com/_next/image?url=%2Fimages%2Flogo-white.png&w=128&q=75" alt="tech logo">
+          </div>
+            <!-- set of links -->
+            <ul class="hidden md:flex gap-6 font-medium">
+                <li><a href="#" class="hover:underline">About Us</a></li>
+                <li><a href="#" class="hover:underline">Courses</a></li>
+                <li><a href="#" class="hover:underline">FAQ</a></li>
+                <li><a href="#" class="hover:underline">Contact Us</a></li>
+            </ul>
+
+            <!-- button -->
+             <div class="hidden md:block">
+                <a href="#" class="bg-white text-indigo-900 px-4 py-2 rounded hover:bg-gray-300 font-semibold">Register</a>
+             </div>
+
+             <!-- mobile view icon -->
+              <div class="space-y-1 md:hidden">
+                <div class="w-6 h-1 bg-white"></div>
+                <div class="w-6 h-1 bg-white"></div>
+                <div class="w-6 h-1 bg-white"></div>
+              </div>
+        </nav>
+     </header>
+     
+     <!-- HERO SECTION -->
+      <section class="bg-indigo-50 py-16">
+        <div class="w-11/12 container mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <!-- text section -->
+             <div class="space-y-5 ">
+                <h1 class="text-3xl md:text-4xl font-bold text-indigo-900">Full Stack Web Development</h1>
+                <p class="text-gray-700 leading-relaxed">Let’s help you become a professional Fullstack web developer. You’ll learn all you need to know to become a Fullstack Developer and build interesting portfolios while learning the fundamentals of HTML, CSS, JavaScript, React, Mongo DB, Express and hosting on Vercel.</p>
+             </div>
+             <!-- form section -->
+              <form class="bg-white p-6 shadow-lg rounded-lg space-y-4">
+                <h3 class="text-lg font-semibold">Register to learn more about the program pricing and curriculum</h3>
+                <!-- first set of inputs -->
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input class="border p-3 rounded border-gray-200 w-full" type="text" placeholder="First Name">
+                    <input class="border p-3 rounded border-gray-200 w-full" type="text" placeholder="Last Name">
+                 </div>
+                 <!-- Remaining inputs -->
+                  <input class="border p-3 rounded border-gray-200 w-full" type="email" placeholder="Email Address">
+                  <input class="border p-3 rounded border-gray-200 w-full" type="tel" placeholder="Phone Number">
+                 <!-- button -->
+                  <button class="w-full bg-indigo-600 text-white py-3 rounded hover:bg-indigo-500 transition cursor-pointer">
+                    Get Program Package
+                  </button>
+              </form>
+        </div>
+      </section>
+      <!-- CONTACT FORM -->
+      <main class="w-11/12 container mx-auto py-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- main form section -->
+        <form class="space-y-4">
+            <!-- first input -->
+             <div>
+                <label for="fullname" class="block font-medium">Full Name</label>
+                <input class="w-full border border-gray-200 p-3 rounded" type="text" id="fullname" placeholder="Full Name">
+             </div>
+            <!-- Second input -->
+             <div>
+                <label class="block font-medium" for="email">Email Address</label>
+                <input class="w-full border border-gray-200 p-3 rounded" type="text" id="email" placeholder="example@example.com">
+             </div>
+             <!-- message input -->
+               <div>
+                <label class="block font-medium" for="msg">Message or Questions</label>
+                <textarea class="w-full border border-gray-200 p-3 rounded" id="msg" rows="5" placeholder="Type your message here.."></textarea>
+             </div>
+             <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded hover:bg-indigo-900 transition cursor-pointer">Send Message</button>
+        </form>
+        <!-- process section -->
+         <section>
+            <h2 class="text-2xl font-bold text-indigo-800 mb-6">Our Process</h2>
+            <!-- gen div -->
+             <div class="space-y-6">
+                <!-- sec 1 -->
+                 <div class="flex gap-4 items-start">
+                    <img src="https://techstudioacademy.com/_next/image?url=%2Ficons%2Fno1.webp&w=96&q=75" alt="" class="w-12 h-12">
+                    <p class="text-gray-700 md:text-[20px]">In 24 weeks, you’ll be a professional Fullstack developer, able to build real-time interactive and dynamic applications.</p>
+                 </div>
+                 <!-- sec 2 -->
+                  <div class="flex gap-4 items-start md:text-[20px]">
+                    <img src="https://techstudioacademy.com/_next/image?url=%2Ficons%2Fno2.webp&w=96&q=75" alt="" class="w-12 h-12">
+                    <p class="text-gray-700">You’ll build real-life websites, APIs, and data-driven apps while collaborating with classmates.</p>
+                  </div>
+                  <!-- sec 3 -->
+                   <div class="flex gap-4 items-start md:text-[20px]">
+                    <img src="https://techstudioacademy.com/_next/image?url=%2Ficons%2Fno3.webp&w=96&q=75" alt="" class="w-12 h-12">
+                    <p class="text-gray-700">Graduate with a solid portfolio and receive mentorship from our career counselors every step of the way.</p>
+                   </div>
+             </div>
+         </section>
+      </main>
+      <!-- FOOTER -->
+    <footer class="bg-indigo-900 text-white py-10">
+      <div class="w-11/12 container mx-auto">
+        <!-- footer sec 1 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 space-y-4">
+          <!-- logo and address -->
+          <div>
+            <img
+              src="https://techstudioacademy.com/_next/image?url=%2Fimages%2Flogo-white.png&w=128&q=75"
+              alt="" class="w-32 mb-4"
+            />
+            <p>1, Ogunlesi Street, Awoyokun Bus Stop, Onipanu, Lagos</p>
+          </div>
+
+          <!-- first set of links -->
+          <div>
+            <h3 class="font-bold mb-2">Courses</h3>
+            <ul class="space-y-1">
+              <li><a class="hover:underline" href="#">Product Design UI/UX</a></li>
+              <li><a class="hover:underline" href="#">Fullstack Development</a></li>
+              <li><a class="hover:underline" href="#">Data Analysis</a></li>
+              <li><a class="hover:underline" href="#">FrontEnd Engineering</a></li>
+              <li><a class="hover:underline" href="#">Cybersecurity</a></li>
+            </ul>
+          </div>
+
+          <!-- second set of links -->
+          <div>
+            <h3 class="font-bold mb-2">About Us</h3>
+            <ul class="space-y-1">
+              <li><a class="hover:underline" href="#">Our Story</a></li>
+              <li><a class="hover:underline" href="#">Contact Us</a></li>
+              <li><a class="hover:underline" href="#">Careers </a></li>
+            </ul>
+          </div>
+
+          <!-- footer form sec -->
+           <div>
+            <h3 class="font-bold mb-2">Subscribe to our Newsletter</h3>
+            <form class="flex flex-col gap-2">
+                <input class="p-2 rounded bg-white text-black" type="email" placeholder="Enter your email Address ">
+                <button class="bg-white text-indigo-900 py-2 rounded font-semibold hover:bg-indigo-500 hover:text-white cursor-pointer">Subscribe</button>
+            </form>
+           </div>
+
+        </div>
+        <hr class="text-gray-300" />
+        <!-- footer sec 2 -->
+        <div>
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm pt-5">
+                <p>&copy; 2025 TechStudio Academy</p>
+                <div class="flex gap-4 mt-2 md:mt-0">
+                    <p>Terms and Policy</p>
+                    <ul class="flex gap-2">
+                        <li><a href="https://x.com/">Twitter</a></li>
+                        <li><a href="https://www.linkedin.com/login">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/login">Facebook</a></li>
+                        <li><a href="https://www.instagram.com/">IG</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    </footer>
+    <!-- whatsapp icon -->
+     <div class="bg-green-500 text-white p-4 rounded-full shadow-lg cursor-pointer fixed bottom-6 right-6">
+        <i class=" text-2xl">WA</i>
+     </div>
+</body>
+</html>
